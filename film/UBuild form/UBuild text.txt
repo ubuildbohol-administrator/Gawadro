@@ -1,0 +1,63 @@
+STEP 1: BASICS
+
+Title
+Gawadro
+
+Short description
+Make certificates for a whole seminar at once. Paste the names, pick a design and export. Nothing leaves your computer, and there is no account.
+
+Full description
+## The problem
+After a seminar, someone has to make a certificate for every person who attended. That means copying names one by one, fixing capital letters, and finding the misspelled one after everything is printed.
+
+## What Gawadro does
+Gawadro makes them all at once, in your browser.
+
+1. **Add the names.** Paste a list, or open an Excel or CSV file.
+2. **Check them.** It fixes ALL CAPS and extra spaces, and points out duplicates, missing names and names that seem to have the last name first. You decide what to change.
+3. **Design the certificate.** Start from 16 ready-made certificates or 32 styles for seminars, sports, school, tech, culture and formal events. Then move, resize and edit anything, with layers, undo and alignment guides.
+4. **Export.** Get one PDF per person, one combined PDF, or two certificates per A4 page.
+
+## It also does the work around the seminar
+- **Who qualifies:** compares registration, attendance and evaluation lists to find who earned a certificate.
+- **Evaluation report:** turns the answers into a report you can open in Word or Excel.
+- **Roles:** different wording for participants, speakers, organizers and winners.
+- **Certificate numbers and signatures.**
+
+## Your list stays private
+Everything happens on your own computer. There is no account, no server and no database, and the browser itself blocks the app from sending your list anywhere. After the first visit it also works offline.
+
+## The name
+From *gawad* (award) and *kuwadro* (picture frame).
+
+[Try Gawadro](https://gawadro.vercel.app)
+
+Category: Web Application
+Status: Published or Deployed
+Type: Individual (choose Team if others built it with you)
+Main department: yours
+
+
+STEP 2: DETAILS AND LINKS
+
+Started / Completed: fill in your own dates, or leave them empty
+Academic year: 2026-2027
+Tags: TypeScript, Preact, Vite, PDF, Certificates, Seminars, Events, Privacy
+Website or live demo: https://gawadro.vercel.app
+Source code: leave empty
+YouTube video: paste your video link here
+
+
+STEP 3: PICTURES (upload in this order)
+
+logo.png            as the Logo
+1 cover.png         Caption: 200 certificates, one click.
+                    For blind visitors: A tower of certificates seen from above with a gold seal in the middle, and the words 200 certificates, one click.
+2 names.png         Caption: Paste the list and check the names.
+                    For blind visitors: The Names page with 200 names in a table, one marked to check.
+3 design.png        Caption: Start from a ready-made certificate and change anything.
+                    For blind visitors: The Design page with a navy and gold award and a panel of templates.
+4 export.png        Caption: Export one PDF each, one combined PDF, or two per page.
+                    For blind visitors: The Check and export page showing 200 certificates ready to export.
+5 home.png          Caption: Type the names or open an Excel file.
+                    For blind visitors: The first page, with a box for names and a place to drop a file.

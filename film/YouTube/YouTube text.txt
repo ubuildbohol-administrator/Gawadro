@@ -1,0 +1,26 @@
+TITLE
+Gawadro: 200 certificates in one click
+
+DESCRIPTION
+You have 200 names, and the certificates are due tomorrow.
+
+Gawadro makes them all at once. Paste the list, check the names it flags, pick a design, change anything you like, and export.
+
+Your list stays on your computer. Nothing is uploaded, and there is no account to make.
+
+Try it: https://gawadro.vercel.app
+
+What the film shows
+- Every certificate on screen was made with Gawadro. The app screens are real.
+- All the names are made up.
+- The whole film is one camera move, and the music and sounds were made for it.
+
+#certificates #seminar #events
+
+TAGS
+certificate maker, bulk certificates, seminar certificates, certificate generator, event certificates, award certificates, certificate of participation, certificate of attendance, webinar certificates, school events, motion graphics, Gawadro
+
+SETTINGS
+Thumbnail: Gawadro thumbnail.jpg
+Category: Science & Technology
+Made for kids: No

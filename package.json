@@ -1,0 +1,41 @@
+{
+  "name": "seminar-certificates",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "npm run build && node -e \"const f=require('fs'),o='.vercel/output';f.rmSync(o,{recursive:true,force:true});f.cpSync('dist',o+'/static',{recursive:true});f.copyFileSync('vercel.output.json',o+'/config.json')\" && npx vercel@latest deploy --prebuilt --prod",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@cantoo/pdf-lib": "^2.11.1",
+    "@expo-google-fonts/cinzel": "^0.4.2",
+    "@expo-google-fonts/great-vibes": "^0.4.1",
+    "@expo-google-fonts/montserrat": "^0.4.2",
+    "@expo-google-fonts/noto-sans": "^0.4.2",
+    "@expo-google-fonts/noto-serif": "^0.4.2",
+    "@expo-google-fonts/playfair-display": "^0.4.2",
+    "@fontsource-variable/archivo": "5.3.1",
+    "docx": "^9.20.0",
+    "fflate": "^0.8.4",
+    "fontkit": "^3.1.1",
+    "papaparse": "^5.7.2",
+    "pdfjs-dist": "^6.5.438",
+    "preact": "^11.3.0",
+    "read-excel-file": "^9.3.32",
+    "write-excel-file": "^4.1.23"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/papaparse": "^5.5.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
